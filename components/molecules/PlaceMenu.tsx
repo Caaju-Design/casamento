@@ -63,6 +63,7 @@ export function PlaceMenu({ menu, locale, t }: { menu: Menu; locale: Locale; t: 
         {t.menuTitle}
       </h2>
       <p className="mx-auto mt-2 max-w-xl text-center font-body text-100 text-text-secondary">{t.menuNote.replace("{date}", date)}</p>
+      {menu.intro && <p className="mx-auto mt-5 max-w-2xl rounded-card bg-pessego-50/80 px-5 py-4 text-center font-body text-200 leading-relaxed text-text-primary">{menu.intro[locale]}</p>}
       <div className="mt-8 grid gap-10 md:grid-cols-2 md:gap-8">
         {group(t.menuFood, menu.food)}
         {group(t.menuDrinks, menu.drinks)}
